@@ -1,2 +1,5 @@
 # rust target dirs
 day_?/target
+
+# pwn.college advent
+pwn/
